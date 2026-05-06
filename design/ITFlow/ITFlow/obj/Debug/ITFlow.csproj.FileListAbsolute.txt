@@ -1,0 +1,14 @@
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\bin\Debug\ITFlow.exe.config
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\bin\Debug\ITFlow.exe
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\bin\Debug\ITFlow.pdb
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.csproj.AssemblyReference.cache
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.Form1.resources
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.Properties.Resources.resources
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.csproj.GenerateResource.cache
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.exe
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.pdb
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.exe.config
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.Forms.CalisanForm.resources
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.Forms.MudurForm.resources
+C:\Users\CASPER\Documents\IT-Flow-App\design\ITFlow\ITFlow\obj\Debug\ITFlow.Forms.StajyerForm.resources
